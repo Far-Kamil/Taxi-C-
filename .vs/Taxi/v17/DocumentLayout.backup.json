@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE79FB14-05A9-4A84-B2BC-7B8E27B5C2B4}|Taxi.csproj|c:\\users\\kamil\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u043F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\taxi\\algorithmtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE79FB14-05A9-4A84-B2BC-7B8E27B5C2B4}|Taxi.csproj|solutionrelative:algorithmtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE79FB14-05A9-4A84-B2BC-7B8E27B5C2B4}|Taxi.csproj|C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\benchmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE79FB14-05A9-4A84-B2BC-7B8E27B5C2B4}|Taxi.csproj|solutionrelative:benchmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE79FB14-05A9-4A84-B2BC-7B8E27B5C2B4}|Taxi.csproj|C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\algorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE79FB14-05A9-4A84-B2BC-7B8E27B5C2B4}|Taxi.csproj|solutionrelative:algorithms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE79FB14-05A9-4A84-B2BC-7B8E27B5C2B4}|Taxi.csproj|C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE79FB14-05A9-4A84-B2BC-7B8E27B5C2B4}|Taxi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T21:35:12.016Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AlgorithmTests.cs",
+              "DocumentMoniker": "C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\AlgorithmTests.cs",
+              "RelativeDocumentMoniker": "AlgorithmTests.cs",
+              "ToolTip": "C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\AlgorithmTests.cs",
+              "RelativeToolTip": "AlgorithmTests.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:21:16.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Algorithms.cs",
+              "DocumentMoniker": "C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\Algorithms.cs",
+              "RelativeDocumentMoniker": "Algorithms.cs",
+              "ToolTip": "C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\Algorithms.cs",
+              "RelativeToolTip": "Algorithms.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T21:48:08.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Benchmarks.cs",
+              "DocumentMoniker": "C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\Benchmarks.cs",
+              "RelativeDocumentMoniker": "Benchmarks.cs",
+              "ToolTip": "C:\\Users\\Kamil\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\\u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u044B\\\u041F\u0440\u0430\u043A\u0442\u0438\u043A\u0430\\2025 5 sem\\Taxi\\Benchmarks.cs",
+              "RelativeToolTip": "Benchmarks.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwDAAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T21:38:10.673Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
